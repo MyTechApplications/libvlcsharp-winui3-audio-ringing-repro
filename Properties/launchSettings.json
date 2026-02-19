@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Sample_LibVLCSharp_App (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Sample_LibVLCSharp_App (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
